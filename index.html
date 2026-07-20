@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Bruno Valente Apps</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem 4rem;
+    line-height: 1.6;
+    color: #1c1c1e;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f2f2f7; background: #000; }
+    a { color: #64b5ff; }
+    .app-block { border-color: #3a3a3c; }
+  }
+  h1 { font-size: 1.75rem; margin-bottom: 0.25rem; }
+  .updated { color: #86868b; font-size: 0.9rem; margin-bottom: 2rem; }
+  h2 { font-size: 1.3rem; margin-top: 2.5rem; border-bottom: 1px solid #d1d1d6; padding-bottom: 0.4rem; }
+  h3 { font-size: 1.05rem; margin-top: 1.5rem; }
+  .app-block { border: 1px solid #d1d1d6; border-radius: 12px; padding: 1.25rem 1.5rem; margin-top: 1rem; }
+  ul { padding-left: 1.25rem; }
+  li { margin-bottom: 0.4rem; }
+  code { background: rgba(127,127,127,0.15); padding: 0.1rem 0.35rem; border-radius: 4px; font-size: 0.9em; }
+  footer { margin-top: 3rem; color: #86868b; font-size: 0.85rem; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="updated">Last updated: July 20, 2026 · Covers all iOS apps published by Bruno Valente</p>
+
+<p>
+  This page describes the privacy practices for all apps developed and published by Bruno Valente
+  on the Apple App Store: <strong>WalletCard</strong>, <strong>WristBrowser</strong>,
+  <strong>ResilienceOS</strong>, <strong>WalletBusinessCard</strong>, and <strong>MightyCam</strong>.
+  Each app's data handling is described separately below because permissions differ per app.
+</p>
+
+<h2>General principles (apply to every app)</h2>
+<ul>
+  <li>No data is sold to third parties, ever.</li>
+  <li>No advertising SDKs or ad-tracking networks are integrated into any app.</li>
+  <li>Purchases are handled entirely by Apple via StoreKit — payment details are never seen by the developer.</li>
+  <li>Any permission an app requests (camera, contacts, location) is used only for the feature it's requested for, and only while the app is in use unless stated otherwise.</li>
+  <li>You can withdraw any permission at any time in iOS Settings → the app's entry, or delete the app to remove all locally stored data.</li>
+</ul>
+
+<h2>Per-app details</h2>
+
+<div class="app-block">
+<h3>WalletCard</h3>
+<p><em>Digital business card app.</em></p>
+<ul>
+  <li><strong>Contacts</strong> — requested only when you choose to save a business card to your address book. WalletCard does not read your existing contacts.</li>
+  <li><strong>Camera</strong> — used only to scan QR codes for importing a contact's card; camera frames are processed on-device and never stored or transmitted.</li>
+  <li><strong>Storage</strong> — all card data is stored locally on your device. No account, no cloud sync, no server.</li>
+  <li><strong>Purchases</strong> — Pro tier unlocks unlimited cards via StoreKit 2 in-app purchase; no personal data is attached to the purchase beyond what Apple's App Store account already manages.</li>
+</ul>
+</div>
+
+<div class="app-block">
+<h3>WristBrowser</h3>
+<p><em>Lightweight web browser for Apple Watch.</em></p>
+<ul>
+  <li><strong>Network access</strong> — used to load the web pages you request. WristBrowser does not operate its own servers and does not log or store browsing history outside your device.</li>
+  <li><strong>Storage</strong> — bookmarks/history (if any) are stored locally on-device only.</li>
+</ul>
+<p style="opacity:0.7"><em>Note: verify this section against WristBrowser's current Info.plist / entitlements before publishing — not re-confirmed in this revision.</em></p>
+</div>
+
+<div class="app-block">
+<h3>ResilienceOS</h3>
+<p><em>Emergency preparedness app.</em></p>
+<ul>
+  <li><strong>Location</strong> — used only to show nearby resources, hazards, and offline maps relevant to your area. Location is not transmitted anywhere; all processing is on-device.</li>
+  <li><strong>Storage</strong> — your backpack inventory, disaster guides, and resilience score are stored locally via SwiftData. No account or cloud backend.</li>
+  <li><strong>Purchases</strong> — Pro features unlocked via StoreKit 2 in-app purchase.</li>
+</ul>
+</div>
+
+<div class="app-block">
+<h3>WalletBusinessCard</h3>
+<p><em>Business card variant app.</em></p>
+<ul>
+  <li><strong>Contacts</strong> and <strong>Camera</strong> — used the same way as WalletCard, for saving cards to your address book and scanning QR codes to import a card.</li>
+  <li><strong>Storage</strong> — data stored locally on-device.</li>
+</ul>
+<p style="opacity:0.7"><em>Note: verify this section against WalletBusinessCard's current Info.plist / entitlements before publishing — not re-confirmed in this revision.</em></p>
+</div>
+
+<div class="app-block">
+<h3>MightyCam</h3>
+<p><em>Professional camera app with LUT support.</em></p>
+<ul>
+  <li><strong>Camera and Microphone</strong> — required for the app's core function: capturing photo and video.</li>
+  <li><strong>Photo Library</strong> — used to save captured photos/videos and to let you import your own <code>.cube</code> LUT files.</li>
+  <li><strong>Location</strong> (if enabled) — used only to embed geotag metadata in captured media, at your choice.</li>
+  <li><strong>Account (Supabase)</strong> — if you create an account, email and authentication data are stored via Supabase to sync your LUT library and settings across devices. Captured photos/videos themselves are not uploaded unless you explicitly export/share them.</li>
+  <li><strong>Purchases</strong> — Pro tier and LUT packs unlocked via StoreKit 2 in-app purchase.</li>
+</ul>
+</div>
+
+<h2>Data retention & deletion</h2>
+<p>
+  Because most data in these apps lives only on your device, uninstalling the app deletes it.
+  For MightyCam's optional Supabase account, you can request deletion of your account and associated
+  data by emailing the contact address below.
+</p>
+
+<h2>Children's privacy</h2>
+<p>These apps are not directed at children under 13, and none knowingly collect personal information from children.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the "Last updated" date at the top of this page will change accordingly.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy or your data: <a href="mailto:brilhatuaestrela@gmail.com">brilhatuaestrela@gmail.com</a></p>
+
+<footer>© 2026 Bruno Valente. This page is the single privacy policy URL used across all App Store Connect listings above.</footer>
+
+</body>
+</html>
