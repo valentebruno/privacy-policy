@@ -33,7 +33,7 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: July 20, 2026 · Covers all iOS apps published by Bruno Valente</p>
+<p class="updated">Last updated: November 30, 2026 · Covers all iOS apps published by Bruno Valente</p>
 
 <p>
   This page describes the privacy practices for all apps developed and published by Bruno Valente
@@ -53,14 +53,19 @@
 
 <h2>Per-app details</h2>
 
-<div class="app-block">
+<div class="app-block" id="walletcard">
 <h3>WalletCard</h3>
-<p><em>Digital business card app.</em></p>
+<p><em>Digital business card app with Apple Wallet, widgets and Apple Watch.</em></p>
 <ul>
-  <li><strong>Contacts</strong> — requested only when you choose to save a business card to your address book. WalletCard does not read your existing contacts.</li>
-  <li><strong>Camera</strong> — used only to scan QR codes for importing a contact's card; camera frames are processed on-device and never stored or transmitted.</li>
-  <li><strong>Storage</strong> — all card data is stored locally on your device. No account, no cloud sync, no server.</li>
-  <li><strong>Purchases</strong> — Pro tier unlocks unlimited cards via StoreKit 2 in-app purchase; no personal data is attached to the purchase beyond what Apple's App Store account already manages.</li>
+  <li><strong>Storage &amp; sync</strong> — your cards (and any photo or logo you add) are stored on your device and, if iCloud is on, in your <em>private</em> iCloud database so they sync across your iPhone, iPad and Apple Watch. Only you can access that data; the developer cannot. No account, no developer servers.</li>
+  <li><strong>Apple Wallet</strong> — passes are created and signed on your device. Nothing is sent to a server.</li>
+  <li><strong>Camera</strong> — used only when you scan a QR code or a paper business card someone gives you. Recognition happens on device; images are never stored or transmitted.</li>
+  <li><strong>Photos</strong> — only the photo or logo you pick for your card is read.</li>
+  <li><strong>NFC</strong> — used only when you choose to write your card to an NFC tag.</li>
+  <li><strong>Contacts</strong> — WalletCard does not request access to or read your contacts. "Add to My Contacts" and scanned cards open the standard iOS contact screen, and you decide whether to save.</li>
+  <li><strong>Sharing</strong> — the details on a card leave your device only when you share it (QR code, AirDrop, Messages, NFC or Apple Wallet), and only to the person you share with.</li>
+  <li><strong>Analytics</strong> — none. No tracking or third-party SDKs.</li>
+  <li><strong>Purchases</strong> — WalletCard Pro is sold through Apple (StoreKit 2); no personal data is attached to the purchase beyond what your App Store account already manages.</li>
 </ul>
 </div>
 
@@ -119,7 +124,7 @@
 <h2>Changes to this policy</h2>
 <p>If this policy changes, the "Last updated" date at the top of this page will change accordingly.</p>
 
-<h2>Contact</h2>
+<h2 id="contact">Contact</h2>
 <p>Questions about this policy or your data: <a href="mailto:brilhatuaestrela@gmail.com">brilhatuaestrela@gmail.com</a></p>
 
 <footer>© 2026 Bruno Valente. This page is the single privacy policy URL used across all App Store Connect listings above.</footer>
