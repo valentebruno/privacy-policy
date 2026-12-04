@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://api.apple-cloudkit.com; img-src https: data: blob:; base-uri 'none'; form-action 'none'">
+<title>Business Card</title>
+<link rel="stylesheet" href="card.css">
+</head>
+<body>
+<main id="app" aria-live="polite">
+  <p class="status" id="status">Loading…</p>
+  <article class="card" id="card" hidden>
+    <div class="face" id="face">
+      <div class="top">
+        <img id="logo" class="logo" alt="" hidden>
+        <img id="photo" class="photo" alt="" hidden>
+      </div>
+      <h1 id="name"></h1>
+      <p id="pronouns" class="pronouns" hidden></p>
+      <p id="role" class="role"></p>
+    </div>
+    <div class="actions">
+      <button id="save" class="primary" type="button">Save Contact</button>
+      <div class="row">
+        <a id="call" class="secondary" hidden>Call</a>
+        <a id="email" class="secondary" hidden>Email</a>
+      </div>
+    </div>
+    <ul id="links" class="links"></ul>
+    <p id="address" class="address" hidden></p>
+  </article>
+  <footer>
+    <p><span id="made">Made with</span> <a href="https://valentebruno.github.io/privacy-policy/#walletcard" id="store">Business Card Wallet</a></p>
+    <p><a id="report" href="https://valentebruno.github.io/privacy-policy/#contact">Report this page</a></p>
+  </footer>
+</main>
+<script src="config.js"></script>
+<script src="card.js"></script>
+</body>
+</html>

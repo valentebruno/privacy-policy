@@ -1,0 +1,26 @@
+:root { --accent: #0A84FF; color-scheme: light dark; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; background: Canvas; color: CanvasText; }
+main { max-width: 480px; margin: 0 auto; padding: 24px 16px calc(24px + env(safe-area-inset-bottom)); }
+.status { text-align: center; padding: 48px 8px; opacity: .8; }
+.face { --primary: #1A1A2E; border-radius: 20px; padding: 22px; aspect-ratio: 1.586; display: flex; flex-direction: column; justify-content: flex-end;
+        background: linear-gradient(135deg, var(--primary), var(--accent)); box-shadow: 0 10px 30px rgba(0,0,0,.18); position: relative; overflow: hidden; }
+.face.dark { color: #fff; } .face.light { color: #111; }
+.top { position: absolute; top: 20px; left: 22px; right: 22px; display: flex; justify-content: space-between; align-items: center; }
+.logo { max-height: 64px; max-width: 55%; object-fit: contain; }
+.photo { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; margin-left: auto; border: 2px solid rgba(255,255,255,.7); }
+h1 { margin: 0; font-size: 1.6rem; line-height: 1.15; overflow-wrap: anywhere; }
+.pronouns { margin: 2px 0 0; opacity: .85; font-size: .95rem; }
+.role { margin: 4px 0 0; opacity: .9; overflow-wrap: anywhere; }
+.actions { margin-top: 18px; display: grid; gap: 10px; }
+button, .secondary { font: inherit; font-weight: 600; border-radius: 12px; min-height: 48px; display: flex; align-items: center; justify-content: center; text-decoration: none; cursor: pointer; }
+.primary { border: 0; background: var(--accent); color: #fff; font-size: 1.05rem; }
+.row { display: flex; gap: 10px; } .row .secondary { flex: 1; border: 1.5px solid var(--accent); color: var(--accent); }
+.links { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 8px; }
+.links a { display: flex; justify-content: space-between; gap: 12px; padding: 14px 16px; border-radius: 12px; background: color-mix(in srgb, CanvasText 6%, Canvas);
+           color: CanvasText; text-decoration: none; min-height: 48px; align-items: center; }
+.links .title { font-weight: 600; } .links .host { opacity: .65; font-size: .9rem; overflow-wrap: anywhere; text-align: right; }
+.address { margin-top: 16px; opacity: .8; white-space: pre-line; }
+footer { margin-top: 32px; text-align: center; font-size: .85rem; opacity: .75; } footer a { color: inherit; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+@media (prefers-reduced-motion: no-preference) { .face { transition: transform .2s; } }

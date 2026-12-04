@@ -37,7 +37,7 @@
 
 <p>
   This page describes the privacy practices for all apps developed and published by Bruno Valente
-  on the Apple App Store: <strong>WalletCard</strong>, <strong>WristBrowser</strong>,
+  on the Apple App Store: <strong>Business Card Wallet</strong>, <strong>WristBrowser</strong>,
   <strong>ResilienceOS</strong>, <strong>WalletBusinessCard</strong>, and <strong>MightyCam</strong>.
   Each app's data handling is described separately below because permissions differ per app.
 </p>
@@ -54,20 +54,22 @@
 <h2>Per-app details</h2>
 
 <div class="app-block" id="walletcard">
-<h3>WalletCard</h3>
+<h3>Business Card Wallet</h3>
 <p><em>Digital business card app with Apple Wallet, widgets and Apple Watch.</em></p>
 <ul>
   <li><strong>Storage &amp; sync</strong> — your cards (and any photo or logo you add) are stored on your device and, if iCloud is on, in your <em>private</em> iCloud database so they sync across your iPhone, iPad and Apple Watch. Only you can access that data; the developer cannot. No account, no developer servers.</li>
   <li><strong>Apple Wallet</strong> — passes are created and signed on your device. Nothing is sent to a server.</li>
   <li><strong>Camera</strong> — used only when you scan a QR code or a paper business card someone gives you. Recognition happens on device; images are never stored or transmitted.</li>
-  <li><strong>Photos</strong> — only the photo or logo you pick for your card is read. If you save a video call background, WalletCard only adds that image to your library; it never reads your library.</li>
+  <li><strong>Photos</strong> — only the photo or logo you pick for your card is read. If you save a video call background, Business Card Wallet only adds that image to your library; it never reads your library.</li>
   <li><strong>Email signature</strong> — copied to your clipboard only when you tap "Copy Email Signature", and pasted wherever you choose.</li>
   <li><strong>NFC</strong> — used only when you choose to write your card to an NFC tag.</li>
-  <li><strong>Contacts</strong> — WalletCard does not request access to or read your contacts. "Add to My Contacts" and scanned cards open the standard iOS contact screen, and you decide whether to save.</li>
+  <li><strong>Web profile (optional)</strong> — only if you tap "Publish Page", a copy of that card (name, pronouns, title, company, email, links, photo and logo; phone and address only if you switch them on) is stored in the app's <em>public</em> iCloud database so anyone with the link can open it. The link contains a long random code; pages are not listed or searchable. Only you can change or remove your page; "Remove Page", or deleting the card, deletes it. The developer could technically read published pages and may remove pages that are reported for abuse. No analytics are collected about who views it.</li>
+  <li><strong>People I Met</strong> — cards you scan or receive with Tap to Exchange are kept, with your notes, on your device and in your private iCloud. Follow-up reminders are local notifications on your device. Exporting a CSV file happens only when you tap Export.</li>
+  <li><strong>Contacts</strong> — Business Card Wallet does not request access to or read your contacts. "Add to My Contacts" and scanned cards open the standard iOS contact screen, and you decide whether to save.</li>
   <li><strong>Sharing</strong> — the details on a card leave your device only when you share it (QR code, AirDrop, Messages, NFC or Apple Wallet), and only to the person you share with.</li>
   <li><strong>Analytics</strong> — none. No tracking or third-party SDKs.</li>
-  <li><strong>Purchases</strong> — WalletCard Pro is sold through Apple (StoreKit 2); no personal data is attached to the purchase beyond what your App Store account already manages.</li>
-  <li><strong>Your rights (GDPR / LGPD)</strong> — because your data never reaches the developer, you exercise every right directly in the app: see it at any time (access), edit any card (rectification), delete a card and it is removed from all your devices and Apple Wallet (erasure), and export any card as a standard .vcf vCard (portability). Nothing is processed in the background, profiled or used for advertising.</li>
+  <li><strong>Purchases</strong> — Business Card Wallet Pro is sold through Apple (StoreKit 2); no personal data is attached to the purchase beyond what your App Store account already manages.</li>
+  <li><strong>Your rights (GDPR / LGPD)</strong> — your data never reaches the developer unless you publish a web profile, and you exercise every right directly in the app: see it at any time (access), edit any card (rectification), delete a card and it is removed from all your devices and Apple Wallet (erasure), and export any card as a standard .vcf vCard and the people you met as CSV (portability). Removing a web page deletes its public copy. Nothing is processed in the background, profiled or used for advertising.</li>
 </ul>
 </div>
 
@@ -95,7 +97,7 @@
 <h3>WalletBusinessCard</h3>
 <p><em>Business card variant app.</em></p>
 <ul>
-  <li><strong>Contacts</strong> and <strong>Camera</strong> — used the same way as WalletCard, for saving cards to your address book and scanning QR codes to import a card.</li>
+  <li><strong>Contacts</strong> and <strong>Camera</strong> — used the same way as Business Card Wallet, for saving cards to your address book and scanning QR codes to import a card.</li>
   <li><strong>Storage</strong> — data stored locally on-device.</li>
 </ul>
 <p style="opacity:0.7"><em>Note: verify this section against WalletBusinessCard's current Info.plist / entitlements before publishing — not re-confirmed in this revision.</em></p>
