@@ -21,6 +21,10 @@
   function status(text) { var s = $("status"); s.textContent = text; s.hidden = false; }
   $("save").textContent = t.save; $("call").textContent = t.call; $("email").textContent = t.email;
   $("made").textContent = t.made; $("report").textContent = t.report; status(t.loading);
+  // Reports name the page, so the right one can be reviewed and removed.
+  var pageID = (location.hash || "").slice(1);
+  $("report").href = "mailto:brilhatuaestrela@gmail.com?subject=" +
+    encodeURIComponent("Report page " + (/^[A-Za-z0-9]{22}$/.test(pageID) ? pageID : "(unknown)"));
   if (cfg.appStoreURL) { $("store").href = cfg.appStoreURL; }
 
   // Only links people can safely open.
@@ -82,7 +86,7 @@
     var dial = phone.replace(/[^0-9+]/g, "");
     if (dial.replace(/\D/g, "").length >= 6) { var c = $("call"); c.href = "tel:" + dial; c.hidden = false; }
     var email = field(f, "email");
-    if (email && /^[^\s@<>"]+@[^\s@<>"]+$/.test(email)) { var e = $("email"); e.href = "mailto:" + email; e.hidden = false; }
+    if (email && /^[^\s@<>"?&#%]+@[^\s@<>"?&#%]+$/.test(email)) { var e = $("email"); e.href = "mailto:" + email; e.hidden = false; }
     var address = field(f, "address");
     if (address) { $("address").textContent = address; $("address").hidden = false; }
 

@@ -38,7 +38,7 @@
 <p>
   This page describes the privacy practices for all apps developed and published by Bruno Valente
   on the Apple App Store: <strong>Business Card Wallet</strong>, <strong>WristBrowser</strong>,
-  <strong>ResilienceOS</strong>, <strong>WalletBusinessCard</strong>, and <strong>MightyCam</strong>.
+  <strong>ResilienceOS</strong>, and <strong>MightyCam</strong>.
   Each app's data handling is described separately below because permissions differ per app.
 </p>
 
@@ -63,7 +63,7 @@
   <li><strong>Photos</strong> — only the photo or logo you pick for your card is read. If you save a video call background, Business Card Wallet only adds that image to your library; it never reads your library.</li>
   <li><strong>Email signature</strong> — copied to your clipboard only when you tap "Copy Email Signature", and pasted wherever you choose.</li>
   <li><strong>NFC</strong> — used only when you choose to write your card to an NFC tag.</li>
-  <li><strong>Web profile (optional)</strong> — only if you tap "Publish Page", a copy of that card (name, pronouns, title, company, email, links, photo and logo; phone and address only if you switch them on) is stored in the app's <em>public</em> iCloud database so anyone with the link can open it. The link contains a long random code; pages are not listed or searchable. Only you can change or remove your page; "Remove Page", or deleting the card, deletes it. The developer could technically read published pages and may remove pages that are reported for abuse. No analytics are collected about who views it.</li>
+  <li><strong>Web profile (optional)</strong> — only if you tap "Publish Page", a copy of that card (name, pronouns, title, company, email, links, photo and logo; phone and address only if you switch them on) is stored in the app's <em>public</em> iCloud database so anyone with the link can open it. The link contains a long random code; pages are not listed or searchable. Only you can change or remove your page; "Remove Page", or deleting the card, deletes it. The page is linked to your iCloud account (that is how only you can change it) but your Apple ID is never shown. Pages that are unlawful, hateful, sexual, or that publish someone else's personal information without consent are not allowed: use "Report this page" on any page, or email the address below with its link, and the developer reviews reports and removes offending pages within 48 hours. No analytics are collected about who views it.</li>
   <li><strong>People I Met</strong> — cards you scan or receive with Tap to Exchange are kept, with your notes, on your device and in your private iCloud. Follow-up reminders are local notifications on your device. Exporting a CSV file happens only when you tap Export.</li>
   <li><strong>Contacts</strong> — Business Card Wallet does not request access to or read your contacts. "Add to My Contacts" and scanned cards open the standard iOS contact screen, and you decide whether to save.</li>
   <li><strong>Sharing</strong> — the details on a card leave your device only when you share it (QR code, AirDrop, Messages, NFC or Apple Wallet), and only to the person you share with.</li>
@@ -94,16 +94,6 @@
 </div>
 
 <div class="app-block">
-<h3>WalletBusinessCard</h3>
-<p><em>Business card variant app.</em></p>
-<ul>
-  <li><strong>Contacts</strong> and <strong>Camera</strong> — used the same way as Business Card Wallet, for saving cards to your address book and scanning QR codes to import a card.</li>
-  <li><strong>Storage</strong> — data stored locally on-device.</li>
-</ul>
-<p style="opacity:0.7"><em>Note: verify this section against WalletBusinessCard's current Info.plist / entitlements before publishing — not re-confirmed in this revision.</em></p>
-</div>
-
-<div class="app-block">
 <h3>MightyCam</h3>
 <p><em>Professional camera app with LUT support.</em></p>
 <ul>
@@ -118,6 +108,9 @@
 <h2>Data retention & deletion</h2>
 <p>
   Because most data in these apps lives only on your device, uninstalling the app deletes it.
+  The exception is a Business Card Wallet web profile you published: it stays online until you tap "Remove Page"
+  or delete the card. If you no longer have the app or device, email the page link to the address below and it
+  will be deleted within 48 hours.
   For MightyCam's optional Supabase account, you can request deletion of your account and associated
   data by emailing the contact address below.
 </p>
